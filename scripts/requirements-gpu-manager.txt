@@ -8,5 +8,5 @@ Pillow==12.2.0
 # Required by semantic_scene_pipeline.py for strict Draft-07 policy validation.
 jsonschema==4.25.1
 # Optional request-format adapters are included in the staged control plane.
-PyYAML==6.0.3
+PyYAML==6.0.4
 xmltodict==1.0.4
