@@ -2,7 +2,7 @@
 # HTTP server/client used by the controller and standalone broker.
 aiohttp==3.13.5
 # Valkey-compatible queue, lease and durable job client.
-redis==8.1.0
+redis==8.2.0
 # Required for image-byte validation and bounded local-vision payload resizing.
 Pillow==12.2.0
 # Required by semantic_scene_pipeline.py for strict Draft-07 policy validation.
